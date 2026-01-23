@@ -1,0 +1,7 @@
+# Ignore the big data folder
+gaemo_bigdata/
+
+# Ignore python system files
+__pycache__/
+*.pyc
+.DS_Store
